@@ -1,16 +1,16 @@
 {
   "username": "adityapoojary07",
-  "ranking": 47137,
+  "ranking": 47006,
   "streak": 69,
   "totalActiveDays": 330,
   "submissions": [
     {
       "difficulty": "All",
-      "count": 923
+      "count": 924
     },
     {
       "difficulty": "Easy",
-      "count": 251
+      "count": 252
     },
     {
       "difficulty": "Medium",
@@ -804,7 +804,8 @@
     "1796774400": 1,
     "1796860800": 1,
     "1796947200": 1,
-    "1797033600": 1
+    "1797033600": 1,
+    "1797120000": 1
   },
-  "lastUpdated": "2026-12-13T12:56:02.283Z"
+  "lastUpdated": "2026-12-14T13:33:32.091Z"
 }
