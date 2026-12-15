@@ -1,12 +1,12 @@
 {
   "username": "adityapoojary07",
-  "ranking": 47006,
+  "ranking": 46865,
   "streak": 69,
-  "totalActiveDays": 330,
+  "totalActiveDays": 329,
   "submissions": [
     {
       "difficulty": "All",
-      "count": 924
+      "count": 925
     },
     {
       "difficulty": "Easy",
@@ -18,7 +18,7 @@
     },
     {
       "difficulty": "Hard",
-      "count": 176
+      "count": 177
     }
   ],
   "calendar": {
@@ -805,7 +805,8 @@
     "1796860800": 1,
     "1796947200": 1,
     "1797033600": 1,
-    "1797120000": 1
+    "1797120000": 1,
+    "1797292800": 1
   },
-  "lastUpdated": "2026-12-14T13:33:32.091Z"
+  "lastUpdated": "2026-12-15T19:13:41.506Z"
 }
